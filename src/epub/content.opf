@@ -39,9 +39,9 @@
 		<meta property="file-as" refines="#fulltitle">The Origin of Species</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<dc:subject id="subject-1">Evolution (Biology)</dc:subject>
-		<dc:subject id="subject-2">Natural selection</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh90004042</meta>
+		<dc:subject id="subject-2">Natural selection</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85090264</meta>
 		<meta property="schema:genre">Nonfiction</meta>
